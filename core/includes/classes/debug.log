@@ -1,0 +1,1744 @@
+[12-Jul-2022 08:27:37 UTC] 
+[12-Jul-2022 08:28:41 UTC] 
+[12-Jul-2022 08:33:20 UTC] 
+[12-Jul-2022 08:37:36 UTC] WP_REST_Request Object
+(
+    [method:protected] => POST
+    [params:protected] => Array
+        (
+            [URL] => Array
+                (
+                )
+
+            [GET] => Array
+                (
+                )
+
+            [POST] => Array
+                (
+                )
+
+            [FILES] => Array
+                (
+                )
+
+            [JSON] => 
+            [defaults] => Array
+                (
+                )
+
+        )
+
+    [headers:protected] => Array
+        (
+            [authorization] => Array
+                (
+                    [0] => 
+                )
+
+            [x_port] => Array
+                (
+                    [0] => 1746
+                )
+
+            [x_real_ip] => Array
+                (
+                    [0] => 105.163.1.247
+                )
+
+            [x_forwarded_proto] => Array
+                (
+                    [0] => https
+                )
+
+            [host] => Array
+                (
+                    [0] => softwareske.net
+                )
+
+            [x_accept_encoding] => Array
+                (
+                    [0] => gzip, deflate, br
+                )
+
+            [connection] => Array
+                (
+                    [0] => close
+                )
+
+            [content_length] => Array
+                (
+                    [0] => 0
+                )
+
+            [sec_ch_ua] => Array
+                (
+                    [0] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+                )
+
+            [sec_ch_ua_mobile] => Array
+                (
+                    [0] => ?0
+                )
+
+            [user_agent] => Array
+                (
+                    [0] => Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+                )
+
+            [cache_control] => Array
+                (
+                    [0] => no-cache
+                )
+
+            [postman_token] => Array
+                (
+                    [0] => 826c46cc-4d64-a6f0-4b93-96d10a0044ff
+                )
+
+            [token] => Array
+                (
+                    [0] => sT4KC4eVXi6w2FnftHpE
+                )
+
+            [sec_ch_ua_platform] => Array
+                (
+                    [0] => "macOS"
+                )
+
+            [accept] => Array
+                (
+                    [0] => */*
+                )
+
+            [origin] => Array
+                (
+                    [0] => chrome-extension://fhbjgbiflinjbdggehcddcbncdddomop
+                )
+
+            [sec_fetch_site] => Array
+                (
+                    [0] => none
+                )
+
+            [sec_fetch_mode] => Array
+                (
+                    [0] => cors
+                )
+
+            [sec_fetch_dest] => Array
+                (
+                    [0] => empty
+                )
+
+            [accept_language] => Array
+                (
+                    [0] => en-US,en;q=0.9,fr;q=0.8
+                )
+
+        )
+
+    [body:protected] => 
+    [route:protected] => /wcjd/v1/waybill
+    [attributes:protected] => Array
+        (
+            [methods] => Array
+                (
+                    [POST] => 1
+                    [PUT] => 1
+                    [PATCH] => 1
+                )
+
+            [accept_json] => 
+            [accept_raw] => 
+            [show_in_index] => 1
+            [args] => Array
+                (
+                )
+
+            [callback] => Array
+                (
+                    [0] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [1] => waybill_rest_api_jd_push
+                )
+
+            [permission_callback] => Closure Object
+                (
+                    [this] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [parameter] => Array
+                        (
+                            [$request] => <required>
+                        )
+
+                )
+
+        )
+
+    [parsed_json:protected] => 1
+    [parsed_body:protected] => 
+)
+
+[12-Jul-2022 08:39:03 UTC] WP_REST_Request Object
+(
+    [method:protected] => POST
+    [params:protected] => Array
+        (
+            [URL] => Array
+                (
+                )
+
+            [GET] => Array
+                (
+                )
+
+            [POST] => Array
+                (
+                    [token] => sT4KC4eVXi6w2FnftHpE
+                    [request_body] => 52532543
+                )
+
+            [FILES] => Array
+                (
+                )
+
+            [JSON] => 
+            [defaults] => Array
+                (
+                )
+
+        )
+
+    [headers:protected] => Array
+        (
+            [authorization] => Array
+                (
+                    [0] => 
+                )
+
+            [x_port] => Array
+                (
+                    [0] => 1746
+                )
+
+            [x_real_ip] => Array
+                (
+                    [0] => 105.163.1.247
+                )
+
+            [x_forwarded_proto] => Array
+                (
+                    [0] => https
+                )
+
+            [host] => Array
+                (
+                    [0] => softwareske.net
+                )
+
+            [x_accept_encoding] => Array
+                (
+                    [0] => gzip, deflate, br
+                )
+
+            [connection] => Array
+                (
+                    [0] => close
+                )
+
+            [content_length] => Array
+                (
+                    [0] => 263
+                )
+
+            [sec_ch_ua] => Array
+                (
+                    [0] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+                )
+
+            [cache_control] => Array
+                (
+                    [0] => no-cache
+                )
+
+            [content_type] => Array
+                (
+                    [0] => multipart/form-data; boundary=----WebKitFormBoundaryEFucRgnuByFjmWcc
+                )
+
+            [sec_ch_ua_mobile] => Array
+                (
+                    [0] => ?0
+                )
+
+            [user_agent] => Array
+                (
+                    [0] => Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+                )
+
+            [sec_ch_ua_platform] => Array
+                (
+                    [0] => "macOS"
+                )
+
+            [postman_token] => Array
+                (
+                    [0] => 0d9e9faf-1d28-0c17-7fe1-6d8aa482d515
+                )
+
+            [accept] => Array
+                (
+                    [0] => */*
+                )
+
+            [origin] => Array
+                (
+                    [0] => chrome-extension://fhbjgbiflinjbdggehcddcbncdddomop
+                )
+
+            [sec_fetch_site] => Array
+                (
+                    [0] => none
+                )
+
+            [sec_fetch_mode] => Array
+                (
+                    [0] => cors
+                )
+
+            [sec_fetch_dest] => Array
+                (
+                    [0] => empty
+                )
+
+            [accept_language] => Array
+                (
+                    [0] => en-US,en;q=0.9,fr;q=0.8
+                )
+
+        )
+
+    [body:protected] => 
+    [route:protected] => /wcjd/v1/waybill
+    [attributes:protected] => Array
+        (
+            [methods] => Array
+                (
+                    [POST] => 1
+                    [PUT] => 1
+                    [PATCH] => 1
+                )
+
+            [accept_json] => 
+            [accept_raw] => 
+            [show_in_index] => 1
+            [args] => Array
+                (
+                )
+
+            [callback] => Array
+                (
+                    [0] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [1] => waybill_rest_api_jd_push
+                )
+
+            [permission_callback] => Closure Object
+                (
+                    [this] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [parameter] => Array
+                        (
+                            [$request] => <required>
+                        )
+
+                )
+
+        )
+
+    [parsed_json:protected] => 1
+    [parsed_body:protected] => 
+)
+
+[12-Jul-2022 08:40:19 UTC] 
+[12-Jul-2022 08:42:09 UTC] WP_REST_Request Object
+(
+    [method:protected] => POST
+    [params:protected] => Array
+        (
+            [URL] => Array
+                (
+                )
+
+            [GET] => Array
+                (
+                )
+
+            [POST] => Array
+                (
+                    [------WebKitFormBoundarymJ0fnw5hfUAA9wli
+Content-Disposition:_form-data;_name] => "token"
+
+sT4KC4eVXi6w2FnftHpE
+------WebKitFormBoundarymJ0fnw5hfUAA9wli
+Content-Disposition: form-data; name="request_body"
+
+52532543
+------WebKitFormBoundarymJ0fnw5hfUAA9wli--
+
+                )
+
+            [FILES] => Array
+                (
+                )
+
+            [JSON] => 
+            [defaults] => Array
+                (
+                )
+
+        )
+
+    [headers:protected] => Array
+        (
+            [authorization] => Array
+                (
+                    [0] => 
+                )
+
+            [x_port] => Array
+                (
+                    [0] => 1728
+                )
+
+            [x_real_ip] => Array
+                (
+                    [0] => 105.163.1.247
+                )
+
+            [x_forwarded_proto] => Array
+                (
+                    [0] => https
+                )
+
+            [host] => Array
+                (
+                    [0] => softwareske.net
+                )
+
+            [x_accept_encoding] => Array
+                (
+                    [0] => gzip, deflate, br
+                )
+
+            [connection] => Array
+                (
+                    [0] => close
+                )
+
+            [content_length] => Array
+                (
+                    [0] => 263
+                )
+
+            [sec_ch_ua] => Array
+                (
+                    [0] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+                )
+
+            [cache_control] => Array
+                (
+                    [0] => no-cache
+                )
+
+            [content_type] => Array
+                (
+                    [0] => application/x-www-form-urlencoded
+                )
+
+            [sec_ch_ua_mobile] => Array
+                (
+                    [0] => ?0
+                )
+
+            [user_agent] => Array
+                (
+                    [0] => Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+                )
+
+            [sec_ch_ua_platform] => Array
+                (
+                    [0] => "macOS"
+                )
+
+            [postman_token] => Array
+                (
+                    [0] => 3f747432-57f6-4503-c4f7-8d5d054b2ebe
+                )
+
+            [accept] => Array
+                (
+                    [0] => */*
+                )
+
+            [origin] => Array
+                (
+                    [0] => chrome-extension://fhbjgbiflinjbdggehcddcbncdddomop
+                )
+
+            [sec_fetch_site] => Array
+                (
+                    [0] => none
+                )
+
+            [sec_fetch_mode] => Array
+                (
+                    [0] => cors
+                )
+
+            [sec_fetch_dest] => Array
+                (
+                    [0] => empty
+                )
+
+            [accept_language] => Array
+                (
+                    [0] => en-US,en;q=0.9,fr;q=0.8
+                )
+
+        )
+
+    [body:protected] => ------WebKitFormBoundarymJ0fnw5hfUAA9wli
+Content-Disposition: form-data; name="token"
+
+sT4KC4eVXi6w2FnftHpE
+------WebKitFormBoundarymJ0fnw5hfUAA9wli
+Content-Disposition: form-data; name="request_body"
+
+52532543
+------WebKitFormBoundarymJ0fnw5hfUAA9wli--
+
+    [route:protected] => /wcjd/v1/waybill
+    [attributes:protected] => Array
+        (
+            [methods] => Array
+                (
+                    [POST] => 1
+                    [PUT] => 1
+                    [PATCH] => 1
+                )
+
+            [accept_json] => 
+            [accept_raw] => 
+            [show_in_index] => 1
+            [args] => Array
+                (
+                )
+
+            [callback] => Array
+                (
+                    [0] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [1] => waybill_rest_api_jd_push
+                )
+
+            [permission_callback] => Closure Object
+                (
+                    [this] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [parameter] => Array
+                        (
+                            [$request] => <required>
+                        )
+
+                )
+
+        )
+
+    [parsed_json:protected] => 1
+    [parsed_body:protected] => 
+)
+
+[12-Jul-2022 08:44:10 UTC] WP_REST_Request Object
+(
+    [method:protected] => POST
+    [params:protected] => Array
+        (
+            [URL] => Array
+                (
+                )
+
+            [GET] => Array
+                (
+                )
+
+            [POST] => Array
+                (
+                    [message_id] => 18301be7-47a4-4259-abbd-47fc09055d94
+                    [format] => JSON
+                    [request_body] => {"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+                    [token] => 7f97ca8c1d2067177aac8a0af4fb666f
+                    [timestamp] => 2022-07-12 08:44:08
+                )
+
+            [FILES] => Array
+                (
+                )
+
+            [JSON] => 
+            [defaults] => Array
+                (
+                )
+
+        )
+
+    [headers:protected] => Array
+        (
+            [authorization] => Array
+                (
+                    [0] => 
+                )
+
+            [x_port] => Array
+                (
+                    [0] => 59784
+                )
+
+            [x_real_ip] => Array
+                (
+                    [0] => 114.67.225.180
+                )
+
+            [x_forwarded_proto] => Array
+                (
+                    [0] => https
+                )
+
+            [host] => Array
+                (
+                    [0] => softwareske.net
+                )
+
+            [connection] => Array
+                (
+                    [0] => close
+                )
+
+            [content_length] => Array
+                (
+                    [0] => 559
+                )
+
+            [content_type] => Array
+                (
+                    [0] => application/x-www-form-urlencoded; charset=UTF-8
+                )
+
+            [user_agent] => Array
+                (
+                    [0] => Apache-HttpClient/4.5.3 (Java/1.8.0_51)
+                )
+
+        )
+
+    [body:protected] => message_id=18301be7-47a4-4259-abbd-47fc09055d94&format=JSON&request_body=%7B%22operateTime%22%3A%222022-07-12+16%3A11%3A07%22%2C%22orderId%22%3A%22100300854883466%22%2C%22traceNode%22%3A%22%E4%B8%8B%E5%8D%95%E6%88%90%E5%8A%9F%22%2C%22vendorCode%22%3A%22010K1648348%22%2C%22vendorName%22%3A%22%E6%8B%A9%E7%8F%82%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%E6%96%87%E5%8C%96%E7%A7%91%E6%8A%80%E5%8F%91%E5%B1%95%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22%2C%22waybillCode%22%3A%22JDVB00000000001%22%7D&token=7f97ca8c1d2067177aac8a0af4fb666f&timestamp=2022-07-12+08%3A44%3A08
+    [route:protected] => /wcjd/v1/waybill
+    [attributes:protected] => Array
+        (
+            [methods] => Array
+                (
+                    [POST] => 1
+                    [PUT] => 1
+                    [PATCH] => 1
+                )
+
+            [accept_json] => 
+            [accept_raw] => 
+            [show_in_index] => 1
+            [args] => Array
+                (
+                )
+
+            [callback] => Array
+                (
+                    [0] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [1] => waybill_rest_api_jd_push
+                )
+
+            [permission_callback] => Closure Object
+                (
+                    [this] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [parameter] => Array
+                        (
+                            [$request] => <required>
+                        )
+
+                )
+
+        )
+
+    [parsed_json:protected] => 1
+    [parsed_body:protected] => 
+)
+
+[12-Jul-2022 09:11:07 UTC] WP_REST_Request Object
+(
+    [method:protected] => POST
+    [params:protected] => Array
+        (
+            [URL] => Array
+                (
+                )
+
+            [GET] => Array
+                (
+                )
+
+            [POST] => Array
+                (
+                    [------WebKitFormBoundaryK8zYS3r0P9acCGom
+Content-Disposition:_form-data;_name] => "message_id"
+
+18301be7-47a4-4259-abbd-47fc09055d94
+------WebKitFormBoundaryK8zYS3r0P9acCGom
+Content-Disposition: form-data; name="format"
+
+JSON
+------WebKitFormBoundaryK8zYS3r0P9acCGom
+Content-Disposition: form-data; name="request_body"
+
+{"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+------WebKitFormBoundaryK8zYS3r0P9acCGom
+Content-Disposition: form-data; name="token"
+
+7f97ca8c1d2067177aac8a0af4fb666f
+------WebKitFormBoundaryK8zYS3r0P9acCGom
+Content-Disposition: form-data; name="timestamp"
+
+2022-07-12 08:44:08
+------WebKitFormBoundaryK8zYS3r0P9acCGom--
+
+                )
+
+            [FILES] => Array
+                (
+                )
+
+            [JSON] => 
+            [defaults] => Array
+                (
+                )
+
+        )
+
+    [headers:protected] => Array
+        (
+            [authorization] => Array
+                (
+                    [0] => 
+                )
+
+            [x_port] => Array
+                (
+                    [0] => 2208
+                )
+
+            [x_real_ip] => Array
+                (
+                    [0] => 105.163.1.247
+                )
+
+            [x_forwarded_proto] => Array
+                (
+                    [0] => https
+                )
+
+            [host] => Array
+                (
+                    [0] => softwareske.net
+                )
+
+            [x_accept_encoding] => Array
+                (
+                    [0] => gzip, deflate, br
+                )
+
+            [connection] => Array
+                (
+                    [0] => close
+                )
+
+            [content_length] => Array
+                (
+                    [0] => 827
+                )
+
+            [sec_ch_ua] => Array
+                (
+                    [0] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+                )
+
+            [cache_control] => Array
+                (
+                    [0] => no-cache
+                )
+
+            [content_type] => Array
+                (
+                    [0] => application/x-www-form-urlencoded
+                )
+
+            [sec_ch_ua_mobile] => Array
+                (
+                    [0] => ?0
+                )
+
+            [user_agent] => Array
+                (
+                    [0] => Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+                )
+
+            [sec_ch_ua_platform] => Array
+                (
+                    [0] => "macOS"
+                )
+
+            [postman_token] => Array
+                (
+                    [0] => 52bc9f6b-b590-8470-1946-7f8e2479628c
+                )
+
+            [accept] => Array
+                (
+                    [0] => */*
+                )
+
+            [origin] => Array
+                (
+                    [0] => chrome-extension://fhbjgbiflinjbdggehcddcbncdddomop
+                )
+
+            [sec_fetch_site] => Array
+                (
+                    [0] => none
+                )
+
+            [sec_fetch_mode] => Array
+                (
+                    [0] => cors
+                )
+
+            [sec_fetch_dest] => Array
+                (
+                    [0] => empty
+                )
+
+            [accept_language] => Array
+                (
+                    [0] => en-US,en;q=0.9,fr;q=0.8
+                )
+
+        )
+
+    [body:protected] => ------WebKitFormBoundaryK8zYS3r0P9acCGom
+Content-Disposition: form-data; name="message_id"
+
+18301be7-47a4-4259-abbd-47fc09055d94
+------WebKitFormBoundaryK8zYS3r0P9acCGom
+Content-Disposition: form-data; name="format"
+
+JSON
+------WebKitFormBoundaryK8zYS3r0P9acCGom
+Content-Disposition: form-data; name="request_body"
+
+{"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+------WebKitFormBoundaryK8zYS3r0P9acCGom
+Content-Disposition: form-data; name="token"
+
+7f97ca8c1d2067177aac8a0af4fb666f
+------WebKitFormBoundaryK8zYS3r0P9acCGom
+Content-Disposition: form-data; name="timestamp"
+
+2022-07-12 08:44:08
+------WebKitFormBoundaryK8zYS3r0P9acCGom--
+
+    [route:protected] => /wcjd/v1/waybill
+    [attributes:protected] => Array
+        (
+            [methods] => Array
+                (
+                    [POST] => 1
+                    [PUT] => 1
+                    [PATCH] => 1
+                )
+
+            [accept_json] => 
+            [accept_raw] => 
+            [show_in_index] => 1
+            [args] => Array
+                (
+                )
+
+            [callback] => Array
+                (
+                    [0] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [1] => waybill_rest_api_jd_push
+                )
+
+            [permission_callback] => Closure Object
+                (
+                    [this] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [parameter] => Array
+                        (
+                            [$request] => <required>
+                        )
+
+                )
+
+        )
+
+    [parsed_json:protected] => 1
+    [parsed_body:protected] => 
+)
+
+[12-Jul-2022 09:11:39 UTC] WP_REST_Request Object
+(
+    [method:protected] => POST
+    [params:protected] => Array
+        (
+            [URL] => Array
+                (
+                )
+
+            [GET] => Array
+                (
+                )
+
+            [POST] => Array
+                (
+                    [------WebKitFormBoundarykUA7EhiiG4aWAqLV
+Content-Disposition:_form-data;_name] => "message_id"
+
+18301be7-47a4-4259-abbd-47fc09055d94
+------WebKitFormBoundarykUA7EhiiG4aWAqLV
+Content-Disposition: form-data; name="format"
+
+JSON
+------WebKitFormBoundarykUA7EhiiG4aWAqLV
+Content-Disposition: form-data; name="request_body"
+
+{"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+------WebKitFormBoundarykUA7EhiiG4aWAqLV
+Content-Disposition: form-data; name="token"
+
+7f97ca8c1d2067177aac8a0af4fb666f
+------WebKitFormBoundarykUA7EhiiG4aWAqLV
+Content-Disposition: form-data; name="timestamp"
+
+2022-07-12 08:44:08
+------WebKitFormBoundarykUA7EhiiG4aWAqLV--
+
+                )
+
+            [FILES] => Array
+                (
+                )
+
+            [JSON] => 
+            [defaults] => Array
+                (
+                )
+
+        )
+
+    [headers:protected] => Array
+        (
+            [authorization] => Array
+                (
+                    [0] => 
+                )
+
+            [x_port] => Array
+                (
+                    [0] => 2208
+                )
+
+            [x_real_ip] => Array
+                (
+                    [0] => 105.163.1.247
+                )
+
+            [x_forwarded_proto] => Array
+                (
+                    [0] => https
+                )
+
+            [host] => Array
+                (
+                    [0] => softwareske.net
+                )
+
+            [x_accept_encoding] => Array
+                (
+                    [0] => gzip, deflate, br
+                )
+
+            [connection] => Array
+                (
+                    [0] => close
+                )
+
+            [content_length] => Array
+                (
+                    [0] => 827
+                )
+
+            [sec_ch_ua] => Array
+                (
+                    [0] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+                )
+
+            [cache_control] => Array
+                (
+                    [0] => no-cache
+                )
+
+            [content_type] => Array
+                (
+                    [0] => application/x-www-form-urlencoded
+                )
+
+            [sec_ch_ua_mobile] => Array
+                (
+                    [0] => ?0
+                )
+
+            [user_agent] => Array
+                (
+                    [0] => Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+                )
+
+            [sec_ch_ua_platform] => Array
+                (
+                    [0] => "macOS"
+                )
+
+            [postman_token] => Array
+                (
+                    [0] => 27ec651b-213d-3f52-b895-73c991aed1f4
+                )
+
+            [accept] => Array
+                (
+                    [0] => */*
+                )
+
+            [origin] => Array
+                (
+                    [0] => chrome-extension://fhbjgbiflinjbdggehcddcbncdddomop
+                )
+
+            [sec_fetch_site] => Array
+                (
+                    [0] => none
+                )
+
+            [sec_fetch_mode] => Array
+                (
+                    [0] => cors
+                )
+
+            [sec_fetch_dest] => Array
+                (
+                    [0] => empty
+                )
+
+            [accept_language] => Array
+                (
+                    [0] => en-US,en;q=0.9,fr;q=0.8
+                )
+
+        )
+
+    [body:protected] => ------WebKitFormBoundarykUA7EhiiG4aWAqLV
+Content-Disposition: form-data; name="message_id"
+
+18301be7-47a4-4259-abbd-47fc09055d94
+------WebKitFormBoundarykUA7EhiiG4aWAqLV
+Content-Disposition: form-data; name="format"
+
+JSON
+------WebKitFormBoundarykUA7EhiiG4aWAqLV
+Content-Disposition: form-data; name="request_body"
+
+{"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+------WebKitFormBoundarykUA7EhiiG4aWAqLV
+Content-Disposition: form-data; name="token"
+
+7f97ca8c1d2067177aac8a0af4fb666f
+------WebKitFormBoundarykUA7EhiiG4aWAqLV
+Content-Disposition: form-data; name="timestamp"
+
+2022-07-12 08:44:08
+------WebKitFormBoundarykUA7EhiiG4aWAqLV--
+
+    [route:protected] => /wcjd/v1/waybill
+    [attributes:protected] => Array
+        (
+            [methods] => Array
+                (
+                    [POST] => 1
+                    [PUT] => 1
+                    [PATCH] => 1
+                )
+
+            [accept_json] => 
+            [accept_raw] => 
+            [show_in_index] => 1
+            [args] => Array
+                (
+                )
+
+            [callback] => Array
+                (
+                    [0] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [1] => waybill_rest_api_jd_push
+                )
+
+            [permission_callback] => Closure Object
+                (
+                    [this] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [parameter] => Array
+                        (
+                            [$request] => <required>
+                        )
+
+                )
+
+        )
+
+    [parsed_json:protected] => 1
+    [parsed_body:protected] => 
+)
+
+[12-Jul-2022 09:16:07 UTC] PHP Parse error:  syntax error, unexpected '$post_data' (T_VARIABLE) in /home/customer/www/softwareske.net/public_html/wp-content/plugins/wc-jd-connector/core/includes/classes/class-wc-jd-connector-run.php on line 246
+[12-Jul-2022 09:16:43 UTC] WP_REST_Request Object
+(
+    [method:protected] => POST
+    [params:protected] => Array
+        (
+            [URL] => Array
+                (
+                )
+
+            [GET] => Array
+                (
+                )
+
+            [POST] => Array
+                (
+                    [------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition:_form-data;_name] => "message_id"
+
+18301be7-47a4-4259-abbd-47fc09055d94
+------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="format"
+
+JSON
+------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="request_body"
+
+{"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="token"
+
+7f97ca8c1d2067177aac8a0af4fb666f
+------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="timestamp"
+
+2022-07-12 08:44:08
+------WebKitFormBoundarytBTyILYqydeZbGmB--
+
+                )
+
+            [FILES] => Array
+                (
+                )
+
+            [JSON] => 
+            [defaults] => Array
+                (
+                )
+
+        )
+
+    [headers:protected] => Array
+        (
+            [authorization] => Array
+                (
+                    [0] => 
+                )
+
+            [x_port] => Array
+                (
+                    [0] => 2364
+                )
+
+            [x_real_ip] => Array
+                (
+                    [0] => 105.163.1.247
+                )
+
+            [x_forwarded_proto] => Array
+                (
+                    [0] => https
+                )
+
+            [host] => Array
+                (
+                    [0] => softwareske.net
+                )
+
+            [x_accept_encoding] => Array
+                (
+                    [0] => gzip, deflate, br
+                )
+
+            [connection] => Array
+                (
+                    [0] => close
+                )
+
+            [content_length] => Array
+                (
+                    [0] => 827
+                )
+
+            [sec_ch_ua] => Array
+                (
+                    [0] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+                )
+
+            [cache_control] => Array
+                (
+                    [0] => no-cache
+                )
+
+            [content_type] => Array
+                (
+                    [0] => application/x-www-form-urlencoded
+                )
+
+            [sec_ch_ua_mobile] => Array
+                (
+                    [0] => ?0
+                )
+
+            [user_agent] => Array
+                (
+                    [0] => Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+                )
+
+            [sec_ch_ua_platform] => Array
+                (
+                    [0] => "macOS"
+                )
+
+            [postman_token] => Array
+                (
+                    [0] => f72460bc-2669-4197-0757-4a84b0a414f3
+                )
+
+            [accept] => Array
+                (
+                    [0] => */*
+                )
+
+            [origin] => Array
+                (
+                    [0] => chrome-extension://fhbjgbiflinjbdggehcddcbncdddomop
+                )
+
+            [sec_fetch_site] => Array
+                (
+                    [0] => none
+                )
+
+            [sec_fetch_mode] => Array
+                (
+                    [0] => cors
+                )
+
+            [sec_fetch_dest] => Array
+                (
+                    [0] => empty
+                )
+
+            [accept_language] => Array
+                (
+                    [0] => en-US,en;q=0.9,fr;q=0.8
+                )
+
+        )
+
+    [body:protected] => ------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="message_id"
+
+18301be7-47a4-4259-abbd-47fc09055d94
+------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="format"
+
+JSON
+------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="request_body"
+
+{"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="token"
+
+7f97ca8c1d2067177aac8a0af4fb666f
+------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="timestamp"
+
+2022-07-12 08:44:08
+------WebKitFormBoundarytBTyILYqydeZbGmB--
+
+    [route:protected] => /wcjd/v1/waybill
+    [attributes:protected] => Array
+        (
+            [methods] => Array
+                (
+                    [POST] => 1
+                    [PUT] => 1
+                    [PATCH] => 1
+                )
+
+            [accept_json] => 
+            [accept_raw] => 
+            [show_in_index] => 1
+            [args] => Array
+                (
+                )
+
+            [callback] => Array
+                (
+                    [0] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [1] => waybill_rest_api_jd_push
+                )
+
+            [permission_callback] => Closure Object
+                (
+                    [this] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [parameter] => Array
+                        (
+                            [$request] => <required>
+                        )
+
+                )
+
+        )
+
+    [parsed_json:protected] => 1
+    [parsed_body:protected] => 
+)
+
+[12-Jul-2022 09:16:43 UTC] ====================================
+[12-Jul-2022 09:16:43 UTC] Array
+(
+    [------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition:_form-data;_name] => "message_id"
+
+18301be7-47a4-4259-abbd-47fc09055d94
+------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="format"
+
+JSON
+------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="request_body"
+
+{"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="token"
+
+7f97ca8c1d2067177aac8a0af4fb666f
+------WebKitFormBoundarytBTyILYqydeZbGmB
+Content-Disposition: form-data; name="timestamp"
+
+2022-07-12 08:44:08
+------WebKitFormBoundarytBTyILYqydeZbGmB--
+
+)
+
+[12-Jul-2022 09:18:58 UTC] WP_REST_Request Object
+(
+    [method:protected] => POST
+    [params:protected] => Array
+        (
+            [URL] => Array
+                (
+                )
+
+            [GET] => Array
+                (
+                )
+
+            [POST] => Array
+                (
+                    [message_id] => 78124135-babf-4184-b5b2-5c07ec7e2a00
+                    [format] => JSON
+                    [request_body] => {"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+                    [token] => 98878ab4df156c6ca594c438c1ba244a
+                    [timestamp] => 2022-07-12 09:18:56
+                )
+
+            [FILES] => Array
+                (
+                )
+
+            [JSON] => 
+            [defaults] => Array
+                (
+                )
+
+        )
+
+    [headers:protected] => Array
+        (
+            [authorization] => Array
+                (
+                    [0] => 
+                )
+
+            [x_port] => Array
+                (
+                    [0] => 64989
+                )
+
+            [x_real_ip] => Array
+                (
+                    [0] => 114.67.225.203
+                )
+
+            [x_forwarded_proto] => Array
+                (
+                    [0] => https
+                )
+
+            [host] => Array
+                (
+                    [0] => softwareske.net
+                )
+
+            [connection] => Array
+                (
+                    [0] => close
+                )
+
+            [content_length] => Array
+                (
+                    [0] => 559
+                )
+
+            [content_type] => Array
+                (
+                    [0] => application/x-www-form-urlencoded; charset=UTF-8
+                )
+
+            [user_agent] => Array
+                (
+                    [0] => Apache-HttpClient/4.5.3 (Java/1.8.0_51)
+                )
+
+        )
+
+    [body:protected] => message_id=78124135-babf-4184-b5b2-5c07ec7e2a00&format=JSON&request_body=%7B%22operateTime%22%3A%222022-07-12+16%3A11%3A07%22%2C%22orderId%22%3A%22100300854883466%22%2C%22traceNode%22%3A%22%E4%B8%8B%E5%8D%95%E6%88%90%E5%8A%9F%22%2C%22vendorCode%22%3A%22010K1648348%22%2C%22vendorName%22%3A%22%E6%8B%A9%E7%8F%82%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%E6%96%87%E5%8C%96%E7%A7%91%E6%8A%80%E5%8F%91%E5%B1%95%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22%2C%22waybillCode%22%3A%22JDVB00000000001%22%7D&token=98878ab4df156c6ca594c438c1ba244a&timestamp=2022-07-12+09%3A18%3A56
+    [route:protected] => /wcjd/v1/waybill
+    [attributes:protected] => Array
+        (
+            [methods] => Array
+                (
+                    [POST] => 1
+                    [PUT] => 1
+                    [PATCH] => 1
+                )
+
+            [accept_json] => 
+            [accept_raw] => 
+            [show_in_index] => 1
+            [args] => Array
+                (
+                )
+
+            [callback] => Array
+                (
+                    [0] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [1] => waybill_rest_api_jd_push
+                )
+
+            [permission_callback] => Closure Object
+                (
+                    [this] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [parameter] => Array
+                        (
+                            [$request] => <required>
+                        )
+
+                )
+
+        )
+
+    [parsed_json:protected] => 1
+    [parsed_body:protected] => 
+)
+
+[12-Jul-2022 09:18:58 UTC] ====================================
+[12-Jul-2022 09:18:58 UTC] Array
+(
+    [message_id] => 78124135-babf-4184-b5b2-5c07ec7e2a00
+    [format] => JSON
+    [request_body] => {"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+    [token] => 98878ab4df156c6ca594c438c1ba244a
+    [timestamp] => 2022-07-12 09:18:56
+)
+
+[12-Jul-2022 09:18:58 UTC] Request body start
+[12-Jul-2022 09:18:58 UTC] {"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+[12-Jul-2022 09:19:20 UTC] WP_REST_Request Object
+(
+    [method:protected] => POST
+    [params:protected] => Array
+        (
+            [URL] => Array
+                (
+                )
+
+            [GET] => Array
+                (
+                )
+
+            [POST] => Array
+                (
+                    [message_id] => 8df55c4e-145c-4c01-ba6c-49f107f0d2ab
+                    [format] => JSON
+                    [request_body] => {"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+                    [token] => 742beade31b0260f991e105d2062ac5b
+                    [timestamp] => 2022-07-12 09:19:17
+                )
+
+            [FILES] => Array
+                (
+                )
+
+            [JSON] => 
+            [defaults] => Array
+                (
+                )
+
+        )
+
+    [headers:protected] => Array
+        (
+            [authorization] => Array
+                (
+                    [0] => 
+                )
+
+            [x_port] => Array
+                (
+                    [0] => 49646
+                )
+
+            [x_real_ip] => Array
+                (
+                    [0] => 114.67.225.180
+                )
+
+            [x_forwarded_proto] => Array
+                (
+                    [0] => https
+                )
+
+            [host] => Array
+                (
+                    [0] => softwareske.net
+                )
+
+            [connection] => Array
+                (
+                    [0] => close
+                )
+
+            [content_length] => Array
+                (
+                    [0] => 559
+                )
+
+            [content_type] => Array
+                (
+                    [0] => application/x-www-form-urlencoded; charset=UTF-8
+                )
+
+            [user_agent] => Array
+                (
+                    [0] => Apache-HttpClient/4.5.3 (Java/1.8.0_51)
+                )
+
+        )
+
+    [body:protected] => message_id=8df55c4e-145c-4c01-ba6c-49f107f0d2ab&format=JSON&request_body=%7B%22operateTime%22%3A%222022-07-12+16%3A11%3A07%22%2C%22orderId%22%3A%22100300854883466%22%2C%22traceNode%22%3A%22%E4%B8%8B%E5%8D%95%E6%88%90%E5%8A%9F%22%2C%22vendorCode%22%3A%22010K1648348%22%2C%22vendorName%22%3A%22%E6%8B%A9%E7%8F%82%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%E6%96%87%E5%8C%96%E7%A7%91%E6%8A%80%E5%8F%91%E5%B1%95%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22%2C%22waybillCode%22%3A%22JDVB00000000001%22%7D&token=742beade31b0260f991e105d2062ac5b&timestamp=2022-07-12+09%3A19%3A17
+    [route:protected] => /wcjd/v1/waybill
+    [attributes:protected] => Array
+        (
+            [methods] => Array
+                (
+                    [POST] => 1
+                    [PUT] => 1
+                    [PATCH] => 1
+                )
+
+            [accept_json] => 
+            [accept_raw] => 
+            [show_in_index] => 1
+            [args] => Array
+                (
+                )
+
+            [callback] => Array
+                (
+                    [0] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [1] => waybill_rest_api_jd_push
+                )
+
+            [permission_callback] => Closure Object
+                (
+                    [this] => Wc_Jd_Connector_Run Object
+                        (
+                        )
+
+                    [parameter] => Array
+                        (
+                            [$request] => <required>
+                        )
+
+                )
+
+        )
+
+    [parsed_json:protected] => 1
+    [parsed_body:protected] => 
+)
+
+[12-Jul-2022 09:19:20 UTC] ====================================
+[12-Jul-2022 09:19:20 UTC] Array
+(
+    [message_id] => 8df55c4e-145c-4c01-ba6c-49f107f0d2ab
+    [format] => JSON
+    [request_body] => {"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+    [token] => 742beade31b0260f991e105d2062ac5b
+    [timestamp] => 2022-07-12 09:19:17
+)
+
+[12-Jul-2022 09:19:20 UTC] Request body start
+[12-Jul-2022 09:19:20 UTC] {"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+[12-Jul-2022 09:33:52 UTC] Array
+(
+    [------WebKitFormBoundaryVipdxNhEjrk8AXwP
+Content-Disposition:_form-data;_name] => "message_id"
+
+18301be7-47a4-4259-abbd-47fc09055d94
+------WebKitFormBoundaryVipdxNhEjrk8AXwP
+Content-Disposition: form-data; name="format"
+
+JSON
+------WebKitFormBoundaryVipdxNhEjrk8AXwP
+Content-Disposition: form-data; name="request_body"
+
+{"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+------WebKitFormBoundaryVipdxNhEjrk8AXwP
+Content-Disposition: form-data; name="token"
+
+7f97ca8c1d2067177aac8a0af4fb666f
+------WebKitFormBoundaryVipdxNhEjrk8AXwP
+Content-Disposition: form-data; name="timestamp"
+
+2022-07-12 08:44:08
+------WebKitFormBoundaryVipdxNhEjrk8AXwP--
+
+)
+
+[12-Jul-2022 09:34:45 UTC] Array
+(
+    [message_id] => 236afa44-05ef-47b0-8f72-153cee6885eb
+    [format] => JSON
+    [request_body] => {"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+    [token] => f31d66adf123cdc52e0dd7735774a896
+    [timestamp] => 2022-07-12 09:34:41
+)
+
+[12-Jul-2022 09:34:45 UTC] Way Bill Code: JDVB00000000001
+[12-Jul-2022 09:34:48 UTC] Array
+(
+    [message_id] => 919f3a9c-2e82-4f8f-adaf-c69f0a633a85
+    [format] => JSON
+    [request_body] => {"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+    [token] => 7eac299b91c98bfd971559a48a3c6098
+    [timestamp] => 2022-07-12 09:34:47
+)
+
+[12-Jul-2022 09:34:48 UTC] Way Bill Code: JDVB00000000001
+[12-Jul-2022 09:34:49 UTC] Array
+(
+    [message_id] => 7796b299-6267-40fc-8494-dec5c568cbaf
+    [format] => JSON
+    [request_body] => {"operateTime":"2022-07-12 16:11:07","orderId":"100300854883466","traceNode":"下单成功","vendorCode":"010K1648348","vendorName":"择珂（上海）文化科技发展有限公司","waybillCode":"JDVB00000000001"}
+    [token] => 24f785a460b58c4889d97e1e4b633b57
+    [timestamp] => 2022-07-12 09:34:44
+)
+
+[12-Jul-2022 09:34:49 UTC] Way Bill Code: JDVB00000000001
